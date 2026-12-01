@@ -456,6 +456,11 @@ table.ba2{font-size:23px}table.ba2 td{padding:13px 16px}.kb b{font-size:30px}
 .sm b{font-size:27px}.sm span{font-size:21px}
 table.full th{font-size:21px}
 
+.pr1{border-collapse:separate;border-spacing:0;font-size:26px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(28,58,122,.07)}
+.pr1 th{padding:14px 18px;text-align:left;font-size:24px;color:var(--muted);background:#f6f9fe}.pr1 th small{display:block;font-size:16px;font-weight:600}
+.pr1 th.m{color:var(--blue);background:var(--ice)}
+.pr1 td{padding:13px 18px;border-top:1px solid #e3ecf8}.pr1 td:first-child{font-weight:700;color:var(--navy)}
+.pr1 td.m{background:var(--ice);font-weight:800;color:var(--navy)}.pr1 td.bad{color:var(--red);font-weight:800}
 .fmap{position:absolute;left:80px;right:80px;bottom:44px;display:flex;gap:6px;z-index:5}
 .fmap span{flex:1;text-align:center;font-size:14px;font-weight:700;padding:5px 4px;border-radius:8px;background:#eef3fb;color:#9aaccc}
 .fmap span.on{background:linear-gradient(90deg,var(--navy),var(--blue));color:#fff}
@@ -567,10 +572,10 @@ table.full th{font-size:21px}
     <div class="oa"></div>
     <div class="oc"><div class="on">2</div><b>แปลงข้อมูลการขัดข้องเป็นดัชนี RAM</b><div class="how">ทำอย่างไร</div><span>คัดงาน [CM] คำนวณ MTBF · MTTR · A · R · M และจำแนกตามรหัสการขัดข้อง <sup class="src">หัวข้อ 1.2.2 · 3.3</sup></span></div>
     <div class="oa"></div>
-    <div class="oc"><div class="on">3</div><b>พัฒนาเว็บ Dashboard</b><div class="how">ทำอย่างไร</div><span>เว็บ 5 หน้า พัฒนาด้วย JavaScript มีหน้าวางแผนเป้าหมาย R/A/M <sup class="src">หัวข้อ 1.2.3 · 5.1.3</sup></span></div>
+    <div class="oc"><div class="on">3</div><b>พัฒนาเว็บแอปพลิเคชัน RAM Insight</b><div class="how">ทำอย่างไร</div><span>เว็บ 5 หน้า พัฒนาด้วย JavaScript มีหน้าวางแผนเป้าหมาย R/A/M <sup class="src">หัวข้อ 1.2.3 · 5.1.3</sup></span></div>
   </div>
   <div class="goal a" style="--d:4"><b>เป้าหมาย</b> ได้ตัวชี้วัด RAM ที่ใช้จัดลำดับความสำคัญของหม้อแปลง และวางแผนบำรุงรักษาได้ตรงสภาพการใช้งาน <sup class="src">หัวข้อ 1.4</sup></div>
-  <aside class="notes"><p class="sp">วัตถุประสงค์มี 3 ข้อต่อกันเป็นลำดับ ข้อแรกศึกษาข้อมูลการขัดข้อง โดยรวบรวมใบคำขอซ่อม 350 รายการและตรวจด้วย Python ข้อสองแปลงข้อมูลเป็นดัชนี RAM ข้อสามทำเป็นเว็บ Dashboard 5 หน้า เป้าหมายคือได้ตัวชี้วัดที่ใช้จัดลำดับหม้อแปลงและวางแผนบำรุงรักษาได้ตรงสภาพจริง</p></aside>
+  <aside class="notes"><p class="sp">วัตถุประสงค์มี 3 ข้อต่อกันเป็นลำดับ ข้อแรกศึกษาข้อมูลการขัดข้อง โดยรวบรวมใบคำขอซ่อม 350 รายการและตรวจด้วย Python ข้อสองแปลงข้อมูลเป็นดัชนี RAM ข้อสามทำเป็นเว็บแอปพลิเคชัน RAM Insight 5 หน้า เป้าหมายคือได้ตัวชี้วัดที่ใช้จัดลำดับหม้อแปลงและวางแผนบำรุงรักษาได้ตรงสภาพจริง</p></aside>
 </section>
 
 <!-- F6 KPI -->
@@ -600,11 +605,11 @@ table.full th{font-size:21px}
     <div class="ms"><i>2</i><b>ตรวจ/ล้างด้วย Python</b><em class="num">5</em><span>เงื่อนไข<br>Data Quality Gate</span><sup class="src">หัวข้อ 3.5.4</sup></div>
     <div class="ms"><i>3</i><b>คัดงาน [CM]</b><em class="num">110</em><span>นับเป็นเหตุขัดข้อง<br>[PM] 240 ไม่นับ</span><sup class="src">ตารางที่ 4.1</sup></div>
     <div class="ms"><i>4</i><b>คำนวณดัชนี</b><em class="num" style="font-size:44px">MTBF · MTTR</em><span>A · R · M<br>รายลูก/รายสถานี</span><sup class="src">หัวข้อ 3.3.2</sup></div>
-    <div class="ms"><i>5</i><b>แสดงบน Dashboard</b><em class="num">5</em><span>หน้าเว็บ<br>JavaScript</span><sup class="src">หัวข้อ 5.1.3</sup></div>
+    <div class="ms"><i>5</i><b>แสดงบนเว็บ RAM Insight</b><em class="num">5</em><span>หน้าเว็บ<br>JavaScript</span><sup class="src">หัวข้อ 5.1.3</sup></div>
     <div class="ms end"><i>6</i><b>ใช้ผลตัดสินใจ</b><em class="num" style="font-size:40px">จัดลำดับ</em><span>วางแผนเป้าหมาย<br>ต่อยอด RCM</span><sup class="src">หัวข้อ 3.4</sup></div>
   </div>
   <div class="fw6 a" style="--d:4"><b>ตรงกับกรอบ 6 ขั้น (ภาพที่ 3.4)</b><span>กำหนดขอบเขต</span>→<span>รวบรวมข้อมูล</span>→<span>สูตรวางแผน</span>→<span>ตั้งเป้ารายลูก</span>→<span>วิเคราะห์คอขวด</span>→<span>ปรับกลยุทธ์</span></div>
-  <aside class="notes"><p class="sp">นี่คือภาพรวมของงานทั้งหมดใน 6 ขั้น เริ่มจากเก็บใบคำขอซ่อม 350 รายการ ตรวจและล้างด้วย Python ตามเงื่อนไข 5 ข้อ คัดเฉพาะงาน [CM] 110 รายการ คำนวณดัชนี แสดงบน Dashboard 5 หน้า แล้วใช้ผลจัดลำดับ วางแผนเป้าหมาย และต่อยอดไปงาน RCM หน้าต่อจากนี้จะมีแถบด้านล่างบอกว่ากำลังอยู่ขั้นไหน</p></aside>
+  <aside class="notes"><p class="sp">นี่คือภาพรวมของงานทั้งหมดใน 6 ขั้น เริ่มจากเก็บใบคำขอซ่อม 350 รายการ ตรวจและล้างด้วย Python ตามเงื่อนไข 5 ข้อ คัดเฉพาะงาน [CM] 110 รายการ คำนวณดัชนี แสดงบน เว็บ RAM Insight 5 หน้า แล้วใช้ผลจัดลำดับ วางแผนเป้าหมาย และต่อยอดไปงาน RCM หน้าต่อจากนี้จะมีแถบด้านล่างบอกว่ากำลังอยู่ขั้นไหน</p></aside>
 </section>
 
 <!-- F8 STEP 1-3 DATA -->
@@ -625,6 +630,30 @@ table.full th{font-size:21px}
     </div>
   </div>
   <aside class="notes"><p class="sp">ขั้นที่ 1 ถึง 3 ข้อมูลหนึ่งแถวในใบคำขอซ่อมมีคำอธิบายงาน รหัสการขัดข้อง เวลาเริ่ม และเวลาเสร็จ ขั้นแรกตรวจด้วย Python 5 เงื่อนไข เช่น เวลาว่าง หรือเวลาเสร็จมาก่อนเวลาเริ่ม แล้วคัดเฉพาะงาน [CM] ซึ่งเป็นการซ่อมเมื่อขัดข้อง ได้ 110 เหตุ ส่วน [PM] 240 รายการเป็นงานตามแผน ไม่นับ</p></aside>
+</section>
+
+<!-- F8b PRIORITY 1 -->
+<section class="slide" id="s7b" data-title="ทำไมนับ [CM] ทั้งหมด ไม่ใช่เฉพาะงานเร่งด่วน" data-sec="2" data-time="90" data-step="3">
+  <div class="kick a"><b>3</b> วิธีดำเนินงาน · ขั้นที่ 3 · นิยามการขัดข้อง</div>
+  <h2 class="h a" style="--d:1">ทำไมนับ <em>[CM] ทั้งหมด</em> ไม่ใช่เฉพาะงานเร่งด่วน</h2>
+  <div class="row" style="margin-top:22px;gap:24px;align-items:stretch">
+    <table class="pr1 a" style="--d:2;flex:1.25">
+      <tr><th></th><th class="m">[CM] ทั้งหมด<small>นิยามหลัก</small></th><th>เฉพาะ Priority 1<small>P-TAP · P-TRIP · P-LEAK-BUSH</small></th></tr>
+      <tr><td>จำนวนเหตุ</td><td class="m">110</td><td>47</td></tr>
+      <tr><td>MTBF รวม</td><td class="m">195.02 วัน</td><td>391.53 วัน</td></tr>
+      <tr><td>MTTR</td><td class="m">8.38 ชม.</td><td>11.76 ชม.</td></tr>
+      <tr><td>R (โอกาสไม่เสีย) 720 ชม.</td><td class="m">85.74%</td><td>92.62%</td></tr>
+      <tr><td>เหตุต่อลูก</td><td class="m">13–23</td><td class="bad">5–11</td></tr>
+      <tr><td>MTBF ต่ำสุด</td><td class="m">PR-TR.1</td><td>PR-TR.1</td></tr>
+    </table>
+    <div class="col a r" style="--d:3;flex:.75;gap:14px">
+      <div class="card fact"><b>ตัวเลขเปลี่ยนตามนิยาม</b><span>นับน้อยลง MTBF ยาวขึ้น แต่ MTTR สูงขึ้น เพราะ Priority 1 รวม P-TAP ทั้ง 16 ครั้งที่ซ่อมนานสุด</span></div>
+      <div class="card fact blue"><b>ข้อสรุปเดิม</b><span>PR-TR.1 มี MTBF ต่ำสุดทั้งสองนิยาม</span></div>
+      <div class="card fact red"><b>จึงใช้ [CM] ทั้งหมด</b><span>Priority 1 เหลือ 5–11 เหตุต่อลูก MTBF ไม่นิ่ง และไม่นับความผิดปกติที่ต้องส่งทีมซ่อมแม้ไม่เร่งด่วน</span></div>
+    </div>
+  </div>
+  <div class="ref">ตารางที่ 4.7 ผลของนิยามการขัดข้องต่อดัชนี RAM · หัวข้อ 4.4 · หัวข้อ 5.3 ข้อ 2 · หัวข้อ 5.4 ข้อ 1 (เสนอให้หน่วยงานกำหนดนิยามที่ใช้จริง)</div>
+  <aside class="notes"><p class="sp">นิยามการขัดข้องเป็นสมมติฐานหลักของงานนี้ จึงลองคำนวณซ้ำโดยนับเฉพาะงานเร่งด่วน Priority 1 ได้ 47 เหตุ MTBF ยาวขึ้นเป็น 391.53 วัน แต่ MTTR สูงขึ้นเป็น 11.76 ชั่วโมงเพราะรวม P-TAP ทั้งหมด ตัวเลขเปลี่ยนตามนิยาม แต่ข้อสรุปเดิม PR-TR.1 มี MTBF ต่ำสุดทั้งสองแบบ งานนี้ใช้ [CM] ทั้งหมด เพราะ Priority 1 เหลือแค่ 5 ถึง 11 เหตุต่อลูก และเสนอให้หน่วยงานกำหนดนิยามที่ใช้จริง</p></aside>
 </section>
 
 <!-- F9 STEP 4 CALC -->
@@ -708,8 +737,8 @@ table.full th{font-size:21px}
     <div class="bt card"><div class="big" style="font-size:64px">2</div><span>สถานี KO · PR</span></div>
     <div class="bt card"><div class="big" style="font-size:64px">110</div><span>เหตุ [CM]</span></div>
   </div>
-  <div class="card a" style="--d:3;margin-top:14px;padding:10px 22px 0"><div class="ctitle">งานซ่อม [CM] รายปี แยกสถานี <span style="font-weight:600;color:var(--muted);font-size:19px">· รวม 10–12 ครั้ง/ปี เฉลี่ย 11 · ไม่มีแนวโน้มขึ้นหรือลงชัดเจน</span> <sup class="src">ตารางที่ 4.6 · ภาพที่ 4.7</sup></div><svg id="cYr" viewBox="0 0 1420 300" width="100%" height="290"></svg></div>
-  <div class="ref">ตารางที่ 4.1 · ตารางที่ 4.6 (พ.ศ. 2569 ถึง พ.ย.) · ข้อมูลรูปแบบเดียวกับ กฟน. (ข้อมูลจริงเป็นข้อมูลภายในที่ไม่สามารถเผยแพร่ได้)</div>
+  <div class="card a" style="--d:3;margin-top:14px;padding:10px 22px 0"><div class="ctitle">งานซ่อม [CM] รายปี แยกสถานี <span style="font-weight:600;color:var(--muted);font-size:19px">· รวม 10–12 ครั้ง/ปี เฉลี่ย 11 · ไม่มีแนวโน้มขึ้นหรือลงชัดเจน</span> <sup class="src">ตารางที่ ค2 · ภาพที่ 4.7</sup></div><svg id="cYr" viewBox="0 0 1420 300" width="100%" height="290"></svg></div>
+  <div class="ref">ตารางที่ 4.1 · ตารางที่ ค2 (พ.ศ. 2569 ถึง พ.ย.) · ข้อมูลรูปแบบเดียวกับ กฟน. (ข้อมูลจริงเป็นข้อมูลภายในที่ไม่สามารถเผยแพร่ได้)</div>
   <aside class="notes"><p class="sp">ข้อมูลที่มีครอบคลุม 10 ปี หม้อแปลง 6 ลูก 2 สถานี รวม 110 เหตุ รายปีค่อนข้างคงที่ รวมสองสถานี 10 ถึง 12 ครั้งต่อปี เป็นข้อมูลรูปแบบเดียวกับ กฟน. เพราะข้อมูลจริงเป็นข้อมูลภายในที่ไม่สามารถเผยแพร่ได้</p></aside>
 </section>
 
@@ -839,11 +868,11 @@ table.full th{font-size:21px}
   <div class="row a" style="--d:2;margin-top:20px;gap:16px;align-items:stretch">
     <div class="sm"><i>1</i><b>ศึกษาข้อมูล</b><span>350 รายการ → [CM] 110 เหตุ · P-FAN พบบ่อยสุด · PR-TR.1 งานซ่อมมากสุด <sup class="src">หัวข้อ 5.1.1</sup></span></div>
     <div class="sm"><i>2</i><b>แปลงเป็นดัชนี RAM</b><span>MTBF · MTTR · A · R · M ด้วย Exponential + ตรวจรูปแบบด้วย Weibull <sup class="src">หัวข้อ 5.1.2</sup></span></div>
-    <div class="sm"><i>3</i><b>เว็บ Dashboard</b><span>5 หน้า · วางแผนเป้าหมาย · Export <sup class="src">หัวข้อ 5.1.3</sup></span></div>
+    <div class="sm"><i>3</i><b>เว็บแอปพลิเคชัน RAM Insight</b><span>5 หน้า · วางแผนเป้าหมาย · Export <sup class="src">หัวข้อ 5.1.3</sup></span></div>
   </div>
   <div class="row a" style="--d:3;margin-top:18px;gap:16px">
     <div class="ask card"><div class="k">1</div><b>เกณฑ์ Availability ที่ กฟน. ใช้จริง</b><span>ใช้แทนเกณฑ์ตั้งต้น 96% <sup class="src">หัวข้อ 5.4 ข้อ 1</sup></span></div>
-    <div class="ask card"><div class="k">2</div><b>ทดลองใช้กับข้อมูลจริง</b><span>ยืนยัน β และ η ด้วยข้อมูลหลายปี <sup class="src">หัวข้อ 5.4 ข้อ 2, 4</sup></span></div>
+    <div class="ask card"><div class="k">2</div><b>ทดลองใช้กับข้อมูลจริง</b><span>ยืนยัน β และ η ด้วยข้อมูลหลายปี <sup class="src">หัวข้อ 5.4 ข้อ 2</sup></span></div>
   </div>
   <div class="closer a" style="--d:5">ข้อมูลงานซ่อม<b>มีอยู่แล้ว</b> แต่ยังเป็นข้อมูลดิบ · โครงงานนี้แปลงเป็นตัวเลข <span class="tagR">R</span>/<span class="tagA">A</span>/<span class="tagM">M</span> ที่ใช้ตัดสินใจได้ · และทำเป็นเว็บที่<em>เปิดดูได้ทันที</em></div>
   <div class="a" style="--d:7;display:flex;align-items:center;gap:24px;margin-top:10px"><span class="big" style="font-size:72px">ขอบคุณค่ะ</span><span style="font-size:22px;color:var(--muted);font-weight:600">ยินดีรับคำถามและคำแนะนำ · <span style="color:var(--blue)">ram2026.online</span></span></div>
@@ -981,7 +1010,7 @@ function bars(id,vals,o){const s=document.getElementById(id);const W=o.W,H=o.H,L
   el('rect',{x:Rr+30,y:112,width:22,height:22,rx:5,fill:'#6aa8fb'},s);el('text',{x:Rr+62,y:130,'font-size':20,'font-weight':700,fill:'#1677f2'},s,'แพรกษา (PR) 50');
   el('text',{x:Rr+30,y:176,'font-size':15,fill:'#8a9bb5'},s,'* ปี 2569 ถึง พ.ย.')})();
 
-(function(){const N=['1 เก็บข้อมูล','2 ตรวจ/ล้าง Python','3 คัด [CM]','4 คำนวณดัชนี','5 Dashboard','6 ใช้ผลตัดสินใจ'];
+(function(){const N=['1 เก็บข้อมูล','2 ตรวจ/ล้าง Python','3 คัด [CM]','4 คำนวณดัชนี','5 แสดงบนเว็บ','6 ใช้ผลตัดสินใจ'];
 document.querySelectorAll('section[data-step]').forEach(s=>{const st=s.dataset.step.split(',').map(Number);const mx=Math.max(...st);const d=document.createElement('div');d.className='fmap';
 N.forEach((n,k)=>{const e=document.createElement('span');e.textContent=n;if(st.includes(k+1))e.className='on';else if(k+1<mx)e.className='done';d.appendChild(e)});s.appendChild(d)})})();
 const h=(location.hash||'').slice(1),st=slides.findIndex(s=>s.id===h);show(st>=0?st:0);
