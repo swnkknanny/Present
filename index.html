@@ -520,6 +520,7 @@ table.stc th{font-size:24px;color:var(--muted);padding:10px 18px;text-align:left
 #objk .obj3 .oc span{font-size:22px!important}#objk .obj3 .oc .how{display:none}#objk .obj3 .oc{padding:16px 20px!important}
 .flow.sc .nd span{font-size:23px!important}#scope .stn{padding:16px 22px!important}#scope .tx{padding:10px!important}
 .smr .sm{padding:14px 20px!important}.smr .sm b{font-size:28px!important}.smr .sm span{font-size:23px!important;margin-top:6px!important}
+#ramf .q3c{padding:12px 20px!important}#ramf .q3c span{font-size:23px!important}#ramf .fx{padding:12px 20px!important}#ramf .bn{padding:8px 18px!important}#ramf .bn b{font-size:34px!important}#ramf .row{margin-top:14px!important}
 #dq3 .bn{padding:8px 18px!important}#dq3 .bn b{font-size:30px!important}#dq3 .fz{padding:8px 22px!important;min-height:0!important}#dq3 .fz b{font-size:34px!important}#dq3 .fz span{font-size:22px!important}#dq3 .col{gap:8px!important}#dq3 .dq li{font-size:24px!important;margin:4px 0!important}
 #sumf .lm,#sumf .lp{padding:10px 18px;font-size:23px}#sumf .lf{gap:10px}
 .rcm2{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:26px;color:#f0b26a;font-weight:800}
@@ -548,7 +549,7 @@ table.stc th{font-size:24px;color:var(--muted);padding:10px 18px;text-align:left
 <div id="stage"><div id="deck">
 <div class="bgfx"><div class="dots"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
 <div id="prog"></div>
-<div id="secbar"><span>บทที่ 1 บทนำ</span><span>บทที่ 2 ทฤษฎี</span><span>บทที่ 3 วิธีดำเนินงาน</span><span>บทที่ 4 ผล</span><span>บทที่ 5 สรุป</span><span>สำรอง</span></div>
+<div id="secbar"><span>บทที่ 1 บทนำ</span><span>บทที่ 2 ทฤษฎี</span><span>บทที่ 3 วิธีดำเนินงาน</span><span>บทที่ 4 ผล</span><span>บทที่ 5 สรุป</span></div>
 <section class="slide" id="s0" data-title="ชื่อเรื่อง" data-sec="-1" data-time="60">
   <div class="lhs">
     <div class="a kick" style="--d:0"><b>โครงงานสหกิจศึกษา</b> · การไฟฟ้านครหลวง (กฟน.)</div>
@@ -891,58 +892,6 @@ table.stc th{font-size:24px;color:var(--muted);padding:10px 18px;text-align:left
   <div class="a" style="--d:3;display:flex;align-items:center;gap:30px;margin-top:50px"><span class="big" style="font-size:110px">ขอบคุณค่ะ</span><span style="font-size:30px;color:var(--muted);font-weight:600">ยินดีรับคำถามและคำแนะนำ · <span style="color:var(--blue)">ram2026.online</span></span></div>
   <aside class="notes"><p class="sp">ขอปิดด้วยประโยคเดียว ข้อมูลงานซ่อมมีอยู่แล้ว แต่ยังเป็นข้อมูลดิบ โครงงานนี้แปลงเป็นตัวเลข R A M ที่ใช้ตัดสินใจได้ และทำเป็นเว็บที่เปิดดูได้ทันที ขอบคุณค่ะ</p></aside>
 </section>
-
-<section class="slide" id="s7b" data-title="[สำรอง] เหตุผลที่นับงาน [CM] ทุกระดับความเร่งด่วน" data-sec="5" data-time="0">
-  <div class="kick a"><b>สำรอง</b> เหตุผลที่นับ [CM] ทั้งหมด · เปิดเมื่อถูกถาม</div>
-  <h2 class="h a" style="--d:1">เหตุผลที่นับงาน <em>[CM] ทุกระดับความเร่งด่วน</em></h2>
-  <div class="row" style="margin-top:22px;gap:24px;align-items:stretch">
-    <table class="pr1 a" style="--d:2;flex:1.25">
-      <tr><th></th><th class="m">[CM] ทั้งหมด<small>นิยามหลัก</small></th><th>เฉพาะ Priority 1<small>P-TAP · P-TRIP · P-LEAK-BUSH</small></th></tr>
-      <tr><td>จำนวนเหตุ</td><td class="m">110</td><td>47</td></tr>
-      <tr><td>MTBF รวม</td><td class="m">195.02 วัน</td><td>391.53 วัน</td></tr>
-      <tr><td>MTTR</td><td class="m">8.38 ชม.</td><td>11.76 ชม.</td></tr>
-      <tr><td>R (โอกาสไม่เสีย) 720 ชม.</td><td class="m">85.74%</td><td>92.62%</td></tr>
-      <tr><td>เหตุต่อตัว</td><td class="m">13–23</td><td class="bad">5–11</td></tr>
-    </table>
-    <div class="col a r" style="--d:3;flex:.75;gap:14px">
-      <div class="card fact"><b>ตัวเลขเปลี่ยนตามนิยาม</b><span>นับน้อยลง MTBF ยาวขึ้น แต่ MTTR สูงขึ้น เพราะ Priority 1 รวม P-TAP ทั้ง 16 ครั้งที่ซ่อมนานสุด</span></div>
-      <div class="card fact blue"><b>ข้อสรุปเดิม</b><span>PR-TR.1 มี MTBF ต่ำสุดทั้งสองนิยาม</span></div>
-      <div class="card fact red"><b>จึงใช้ [CM] ทั้งหมด</b><span>Priority 1 เหลือ 5–11 เหตุต่อตัว MTBF ไม่นิ่ง และไม่นับความผิดปกติที่ต้องส่งทีมซ่อมแม้ไม่เร่งด่วน</span></div>
-    </div>
-  </div>
-  <div class="ref">ตารางที่ 4.7 ผลของนิยามการขัดข้องต่อดัชนี RAM · หัวข้อ 4.4 · หัวข้อ 5.3 ข้อ 2 · หัวข้อ 5.4 ข้อ 1 (เสนอให้หน่วยงานกำหนดนิยามที่ใช้จริง)</div>
-  <aside class="notes"><p class="sp">นิยามการขัดข้องเป็นสมมติฐานหลักของงานนี้ จึงลองคำนวณซ้ำโดยนับเฉพาะงานเร่งด่วน Priority 1 ได้ 47 เหตุ MTBF ยาวขึ้นเป็น 391.53 วัน แต่ MTTR สูงขึ้นเป็น 11.76 ชั่วโมงเพราะรวม P-TAP ทั้งหมด ตัวเลขเปลี่ยนตามนิยาม แต่ข้อสรุปเดิม PR-TR.1 มี MTBF ต่ำสุดทั้งสองแบบ งานนี้ใช้ [CM] ทั้งหมด เพราะ Priority 1 เหลือแค่ 5 ถึง 11 เหตุต่อตัว และเสนอให้หน่วยงานกำหนดนิยามที่ใช้จริง</p></aside>
-</section>
-
-<section class="slide" id="station" data-title="[สำรอง] แนวโน้มรายปี และผลรายสถานี" data-sec="5" data-time="0">
-  <div class="kick a"><b>สำรอง</b> รายปีและรายสถานี · เปิดเมื่อถูกถาม</div>
-  <h2 class="h a" style="--d:1">แนวโน้มรายปี <em>และผลรายสถานี</em></h2>
-  <div class="card a" style="--d:2;margin-top:18px;padding:10px 22px 0"><div class="ctitle">งานซ่อม [CM] รายปี · รวม 10–12 ครั้ง/ปี ไม่มีแนวโน้มชัดเจน <sup class="src">รูปที่ 4.7 · ตารางที่ ค2</sup></div><svg id="cYr" viewBox="0 0 1420 300" width="100%" height="270"></svg></div>
-  <table class="stc a" style="--d:3"><tr><th></th><th>เหตุ</th><th>MTBF (วัน)</th><th>MTTR (ชม.)</th><th>A (%)</th></tr>
-    <tr><td>คอต่อ KO</td><td>60</td><td>181.44</td><td>8.05</td><td>99.81</td></tr>
-    <tr><td>แพรกษา PR</td><td>50</td><td>211.48</td><td>8.77</td><td>99.81</td></tr></table>
-  <div class="ref">ตารางที่ 4.6 · A รายสถานี = ค่าเฉลี่ยของหม้อแปลง 3 ตัว ไม่ใช่ A ของสถานีทั้งระบบ (หัวข้อ 5.3 ข้อ 5)</div>
-  <aside class="notes"><p class="sp">รายปีค่อนข้างคงที่ 10 ถึง 12 ครั้งต่อปี ไม่มีแนวโน้มชัด ถ้าเทียบสถานี คอต่อเสียบ่อยกว่า 60 ครั้ง MTBF 181.44 วัน แต่ซ่อมเร็วกว่า 8.05 ชั่วโมง แพรกษา 50 ครั้ง MTBF 211.48 วัน MTTR 8.77 A เท่ากัน 99.81 ซึ่งเป็นค่าเฉลี่ยของหม้อแปลงในสถานี ไม่ใช่ A ของสถานีทั้งระบบ</p></aside>
-</section>
-
-<section class="slide" id="s10" data-title="[สำรอง] การเลือกการแจกแจงของหม้อแปลงแต่ละตัว" data-sec="5" data-time="0">
-  <div class="kick a"><b>สำรอง</b> β รายตัว · เปิดเมื่อถูกถาม</div>
-  <h2 class="h a" style="--d:1">การเลือกการแจกแจง<em>ของหม้อแปลงแต่ละตัว</em></h2>
-  <table class="full a" style="--d:2;margin-top:20px;font-size:24px">
-    <tr><th>หม้อแปลง</th><th>TBF (ค่า)</th><th>≥ 10 ค่า?</th><th>β</th><th>β นอก 0.9–1.1?</th><th>ระบบแนะนำ (R)</th><th>R 720 ชม. Exp (%)</th><th>R 720 ชม. Weibull (%)</th></tr>
-    <tr><td>KO-TR.1</td><td>21</td><td>✓</td><td>1.89</td><td>✓</td><td class="wbc">Weibull</td><td>83.66</td><td>97.10</td></tr>
-    <tr><td>KO-TR.2</td><td>20</td><td>✓</td><td>2.04</td><td>✓</td><td class="wbc">Weibull</td><td>83.34</td><td>97.72</td></tr>
-    <tr><td>KO-TR.3</td><td>16</td><td>✓</td><td>1.30</td><td>✓</td><td class="wbc">Weibull</td><td>87.25</td><td>94.08</td></tr>
-    <tr><td>PR-TR.1</td><td>22</td><td>✓</td><td>2.24</td><td>✓</td><td class="wbc">Weibull</td><td>82.26</td><td>98.09</td></tr>
-    <tr><td>PR-TR.2</td><td>12</td><td>✓</td><td>2.82</td><td>✓</td><td class="wbc">Weibull</td><td>89.64</td><td>99.86</td></tr>
-    <tr><td>PR-TR.3</td><td>13</td><td>✓</td><td>1.55</td><td>✓</td><td class="wbc">Weibull</td><td>88.75</td><td>97.04</td></tr>
-  </table>
-  <div class="row a" style="--d:3;margin-top:16px;gap:16px">
-    <div class="card fact"><b>เวลาซ่อม (M)</b><span>รวม 110 ค่า β = 2.287 · η = 9.35 ชม. → แนะนำ Weibull เช่นกัน <sup class="src">หัวข้อ 4.7</sup></span></div>
-    <div class="card fact red"><b>ข้อควรระวัง</b><span>β คำนวณจาก TBF 12–22 ค่าต่อตัว ต้องยืนยันด้วยข้อมูลจริง <sup class="src">หัวข้อ 4.7 · 5.3</sup></span></div>
-  </div>
-  <aside class="notes"><p class="sp">พอใช้กฎกับข้อมูลจริง ทั้ง 6 ตัวมี TBF ตั้งแต่ 12 ค่าขึ้นไป และ β มากกว่า 1.1 ทุกตัว ระบบจึงแนะนำ Weibull ในหน้าวางแผนทุกตัว เช่น KO-TR.1 R หรือโอกาสไม่เสียใน 1 เดือน ตาม Exponential 83.66 แต่ตาม Weibull 97.10 เพราะ β มากกว่า 1 โอกาสเสียช่วงสั้น ๆ หลังซ่อมจึงต่ำกว่า เวลาซ่อมก็ได้ β 2.287 จึงแนะนำ Weibull สำหรับ M ด้วย แต่ β มาจากข้อมูลแค่ 12 ถึง 22 ค่าต่อตัว ต้องยืนยันกับข้อมูลจริง</p></aside>
-</section>
 <div id="foot"><div class="br"><i><b style="background:var(--R)"></b><b style="background:var(--A)"></b><b style="background:var(--M)"></b></i>RAM Insight · โครงงานสหกิจศึกษา</div><div id="num"></div></div>
 </div></div>
 
@@ -950,12 +899,12 @@ table.stc th{font-size:24px;color:var(--muted);padding:10px 18px;text-align:left
 <div id="timer"></div>
 <div id="notes" class="ov"></div>
 <div id="ovw" class="ov"><h3>ภาพรวมสไลด์ · คลิกเพื่อไป</h3><div class="grid"></div></div>
-<div id="help" class="ov"><b style="color:var(--navy)">ปุ่มลัด</b><br><kbd>→</kbd> <kbd>Space</kbd> ถัดไป · <kbd>←</kbd> ย้อน<br><kbd>N</kbd> บทพูด · <kbd>S</kbd> คู่มือผู้นำเสนอ<br><kbd>O</kbd> ภาพรวม · <kbd>T</kbd> จับเวลา · <kbd>F</kbd> เต็มจอ<br><kbd>D</kbd> หน้าสาธิต · <kbd>Q</kbd> สำรอง ส1–ส8</div>
+<div id="help" class="ov"><b style="color:var(--navy)">ปุ่มลัด</b><br><kbd>→</kbd> <kbd>Space</kbd> ถัดไป · <kbd>←</kbd> ย้อน<br><kbd>N</kbd> บทพูด · <kbd>S</kbd> คู่มือผู้นำเสนอ<br><kbd>O</kbd> ภาพรวม · <kbd>T</kbd> จับเวลา · <kbd>F</kbd> เต็มจอ<br></div>
 
 
 <div id="guide" class="ov"><div class="wrap">
   <h3>คู่มือผู้นำเสนอ · RAM Insight (Flow)</h3>
-  <div class="tabs"><button class="btn on" data-p="p1">1 ตารางสรุปสไลด์</button><button class="btn" data-p="p2">2 บทพูด</button><button class="btn" data-p="p4">3 ถาม-ตอบ ส1–ส8</button><button class="btn" data-p="p5">4 เช็กลิสต์</button><button class="btn pri" id="gclose">ปิด (Esc)</button></div>
+  <div class="tabs"><button class="btn on" data-p="p1">1 ตารางสรุปสไลด์</button><button class="btn" data-p="p2">2 บทพูด</button><button class="btn" data-p="p4">3 ถาม-ตอบ</button><button class="btn" data-p="p5">4 เช็กลิสต์</button><button class="btn pri" id="gclose">ปิด (Esc)</button></div>
   <div class="pane on" id="p1"><table class="ot"><thead><tr><th>#</th><th>หัวข้อ (1–8)</th><th>สไลด์</th><th>ภาพที่ใช้</th><th>เวลา</th><th>สะสม</th></tr></thead><tbody></tbody></table></div>
   <div class="pane" id="p2"></div>
   <div class="pane" id="p4"></div>
@@ -969,7 +918,7 @@ table.stc th{font-size:24px;color:var(--muted);padding:10px 18px;text-align:left
 (function(){
 const deck=document.getElementById('deck');
 const slides=[...document.querySelectorAll('.slide')];
-const mainCount=slides.findIndex(s=>s.id==='s-end')+1;const SECN=["บทที่ 1 บทนำ", "บทที่ 2 ทฤษฎี", "บทที่ 3 วิธีดำเนินงาน", "บทที่ 4 ผล", "บทที่ 5 สรุป", "สำรอง"];
+const mainCount=slides.findIndex(s=>s.id==='s-end')+1;const SECN=["บทที่ 1 บทนำ", "บทที่ 2 ทฤษฎี", "บทที่ 3 วิธีดำเนินงาน", "บทที่ 4 ผล", "บทที่ 5 สรุป"];
 slides.forEach((s,i)=>{if(!s.id)s.id='s'+(i+1)});
 let cur=0;
 const secs=[...document.querySelectorAll('#secbar span')];
